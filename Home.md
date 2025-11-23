@@ -18,5 +18,6 @@ Utilizando pulseras inteligentes y microcontroladores, se averigua en qué habit
 * Sensor humedad de suelo.
 * Sensor luminosidad ambiente.
 * IR transmitter Module.
+* IR receiver Module.
 * LCD module.
 * Sensor de colision.
