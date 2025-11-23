@@ -4,9 +4,9 @@ SeDiGaCa
 Domotic Bluetooth Band
 ### Miembros del grupo
 * Sergio (CEO)
-* Diego
-* Gabriel
-* Carmen
+* Diego (CTO)
+* Gabriel (CPO)
+* Carmen (COO)
 ### Descripción
 Utilizando pulseras inteligentes y microcontroladores, se averigua en qué habitación se encuentran los usuarios y se publican los datos recolectados a un microcontrolador que actúa como broker. Utilizando apps de centralización de automatización de hogares (i.e. Home Assistant) se obtiene información sobre el estado del hogar y podemos modificar comportamientos en función del usuario detectado.
 ### Sensores / actuadores
