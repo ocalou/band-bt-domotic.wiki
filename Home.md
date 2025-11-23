@@ -14,7 +14,6 @@ Utilizando pulseras inteligentes y microcontroladores, se averigua en qué habit
 * Sensor Calidad del aire.
 * Servo motor.
 * Relé.
-* Leds de colores. 
 * Sensor humedad de suelo.
 * Sensor luminosidad ambiente.
 * IR transmitter Module.
