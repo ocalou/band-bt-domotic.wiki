@@ -3,7 +3,7 @@ SeDiGaCa
 ### Nombre de la solución
 Domotic Bluetooth Band
 ### Miembros del grupo
-* Sergio 
+* Sergio (CEO)
 * Diego
 * Gabriel
 * Carmen
