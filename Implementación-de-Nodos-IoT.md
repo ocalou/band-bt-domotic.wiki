@@ -1,12 +1,12 @@
 ## Nodos con hardware real
-### Nodo 1
+### Nodo Calidad de Aire
 TBD
 
-### Nodo 2
+### Nodo Temperatura y Humedad
 TBD
 
-### Nodo 3
+### Nodo Luminosidad Ambiente
 TBD
 
-### Nodo 4
+### Nodo Humedad de Suelo
 TBD
