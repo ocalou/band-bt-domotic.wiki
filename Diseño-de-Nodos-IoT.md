@@ -1,4 +1,4 @@
-## Nodo 1
+## Nodo Calidad de Aire
 ### Diseño
 TBD
 
@@ -8,7 +8,7 @@ TBD
 ### PCB
 TBD
 
-## Nodo 2
+## Nodo Temperatura y Humedad
 ### Diseño
 TBD
 
@@ -18,7 +18,7 @@ TBD
 ### PCB
 TBD
 
-## Nodo 3
+## Nodo Luminosidad Ambiente
 ### Diseño
 TBD
 
@@ -28,7 +28,7 @@ TBD
 ### PCB
 TBD
 
-## Nodo 4
+## Nodo Humedad de Suelo
 ### Diseño
 TBD
 
