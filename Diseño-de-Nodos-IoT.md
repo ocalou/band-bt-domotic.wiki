@@ -1,39 +1,39 @@
-### Nodo 1
-## Diseño
+## Nodo 1
+### Diseño
 TBD
 
-## Esquemático
+### Esquemático
 TBD
 
-## PCB
+### PCB
 TBD
 
-### Nodo 2
-## Diseño
+## Nodo 2
+### Diseño
 TBD
 
-## Esquemático
+### Esquemático
 TBD
 
-## PCB
+### PCB
 TBD
 
-### Nodo 3
-## Diseño
+## Nodo 3
+### Diseño
 TBD
 
-## Esquemático
+### Esquemático
 TBD
 
-## PCB
+### PCB
 TBD
 
-### Nodo 4
-## Diseño
+## Nodo 4
+### Diseño
 TBD
 
-## Esquemático
+### Esquemático
 TBD
 
-## PCB
+### PCB
 TBD
