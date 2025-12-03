@@ -21,10 +21,6 @@ PCB:
 
 Construcción real en tabla de prototipado:
 
-
-
-![p4](https://github.com/user-attachments/assets/b728c6a9-f922-4435-bc8f-558d89a3211f)
-
 ![p6](https://github.com/user-attachments/assets/748ef813-0098-49a6-9d65-6e691c337aff)
 
 Código que permite la comunicación de las lecturas del sensor de luz ambiente por MQTT:
@@ -45,7 +41,7 @@ PubSubClient client(espClient);
 
 const int sensorPin = 3;  // Pin do sensor
 const int ledPin = 14;    // Pin do LED
-const int threshold = 100; // Threshold
+const int threshold = 200; // Threshold
 
 void setup() {
     Serial.begin(115200);
@@ -85,9 +81,9 @@ void loop() {
 
     // Condición
     if (sensorValue > threshold) {
-        digitalWrite(ledPin, HIGH);  // Apagar LED
+        digitalWrite(ledPin, LOW);  // Apagar LED
     } else {
-        digitalWrite(ledPin, LOW);   // Acender LED
+        digitalWrite(ledPin, HIGH);   // Acender LED
     }
 
     delay(5000);
@@ -98,21 +94,23 @@ Consola del monitor serie donde se muestra la lectura de la luminosidad ambiente
 
 <img width="519" height="729" alt="image" src="https://github.com/user-attachments/assets/0c30c4bd-f0fa-4da7-91df-64f955f4948f" />
 
+Respuesta del LED físico:
+
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/1fcd78f0-63a7-4a05-b035-ff8e39db96f5" />
+
 El topic al que se mandan los datos es `SDGC-NAPIoT/luminosity2`. Este es el topic al que se suscribe el nodo MQTT IN de Node-Red. En la siguiente captura se muestra la disposición de los nodos en Node-RED:
 
 <img width="881" height="270" alt="image" src="https://github.com/user-attachments/assets/08bad963-73e4-415d-a3d7-6f541b3b0c42" />
-
-Y en la siguiente captura se muestra la captura efectiva de los datos en el nodo Dashboard 2.0:
-
-<img width="931" height="815" alt="image" src="https://github.com/user-attachments/assets/e695b2ea-6405-4578-8362-e7fb6378121e" />
 
 El actuador se simula con un switch. Cuando la lectura sobrepasa un umbral, el switch debe apagarse. Para esto utilizamos el nodo FUNCTION con la siguiente lógica:
 
 <img width="867" height="748" alt="image" src="https://github.com/user-attachments/assets/0a59ca6d-50db-42f8-b8a8-d85df50014fc" />
 
-Vemos como, mientras está por debajo de 100, el switch se mantiene apagado:
+En las siguientes capturas se muestra el chart del Dashboard 2.0. El switch se mantiene apagado hasta que la lectura sobrepasa el umbral, cambiando su estado de forma automática.
 
-<img width="930" height="814" alt="image" src="https://github.com/user-attachments/assets/ae27c0a1-c928-476b-a7a4-4fb1c2d81fca" />
+<img width="929" height="822" alt="image" src="https://github.com/user-attachments/assets/887f5fc8-f5c8-4a21-aec8-c58caee400a8" />
+<img width="935" height="819" alt="image" src="https://github.com/user-attachments/assets/2cae797b-fc73-4959-8866-888585df62f3" />
+
 
 ### Nodo Humedad de Suelo
 TBD
