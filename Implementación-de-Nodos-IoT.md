@@ -96,7 +96,7 @@ Consola del monitor serie donde se muestra la lectura de la luminosidad ambiente
 
 Respuesta del LED físico:
 
-<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/1fcd78f0-63a7-4a05-b035-ff8e39db96f5" />
+<img width="1280" height="500" alt="image" src="https://github.com/user-attachments/assets/1fcd78f0-63a7-4a05-b035-ff8e39db96f5" />
 
 El topic al que se mandan los datos es `SDGC-NAPIoT/luminosity2`. Este es el topic al que se suscribe el nodo MQTT IN de Node-Red. En la siguiente captura se muestra la disposición de los nodos en Node-RED:
 
@@ -106,7 +106,7 @@ El actuador se simula con un switch. Cuando la lectura sobrepasa un umbral, el s
 
 <img width="867" height="748" alt="image" src="https://github.com/user-attachments/assets/0a59ca6d-50db-42f8-b8a8-d85df50014fc" />
 
-En las siguientes capturas se muestra el chart del Dashboard 2.0. El switch se mantiene apagado hasta que la lectura sobrepasa el umbral, cambiando su estado de forma automática.
+En las siguientes capturas se muestra el chart del Dashboard 2.0. El switch se mantiene apagado mientras la lectura no esté por debajo del umbral.
 
 <img width="929" height="822" alt="image" src="https://github.com/user-attachments/assets/887f5fc8-f5c8-4a21-aec8-c58caee400a8" />
 <img width="935" height="819" alt="image" src="https://github.com/user-attachments/assets/2cae797b-fc73-4959-8866-888585df62f3" />
