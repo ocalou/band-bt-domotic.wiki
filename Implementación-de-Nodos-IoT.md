@@ -96,7 +96,7 @@ Consola del monitor serie donde se muestra la lectura de la luminosidad ambiente
 
 Respuesta del LED físico:
 
-<img width="1280" height="500" alt="image" src="https://github.com/user-attachments/assets/1fcd78f0-63a7-4a05-b035-ff8e39db96f5" />
+<img width="1280" height="700" alt="image" src="https://github.com/user-attachments/assets/1fcd78f0-63a7-4a05-b035-ff8e39db96f5" />
 
 El topic al que se mandan los datos es `SDGC-NAPIoT/luminosity2`. Este es el topic al que se suscribe el nodo MQTT IN de Node-Red. En la siguiente captura se muestra la disposición de los nodos en Node-RED:
 
