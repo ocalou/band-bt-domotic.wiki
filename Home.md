@@ -18,5 +18,4 @@ Utilizando pulseras inteligentes y microcontroladores, se averigua en qué habit
 * Sensor luminosidad ambiente.
 * IR transmitter Module.
 * IR receiver Module.
-* LCD module.
 * Sensor de colision.
